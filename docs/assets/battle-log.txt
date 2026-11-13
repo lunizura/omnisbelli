@@ -1,0 +1,26 @@
+OMNISBELLI // SAMPLE BATTLE LOG
+Scenario 2: Macragge Polar Fortress (4M Imperial defenders vs 250M Tyranids)
+Captured from a headless run of the C++20 simulation engine (no doctrines triggered).
+
+[CHECKPOINTS - every 20 simulation seconds]
+  DAY 00 // 00:00:00 | Orbital Defense Grid (breach 0.0%) | defenders 3,956,040 | attackers 250,000,050
+  DAY 00 // 00:00:19 | Ash Wastes Perimeter (breach 9.1%) | defenders 3,559,062 | attackers 48,986,537
+  DAY 00 // 00:00:40 | Ash Wastes Perimeter (breach 76.7%) | defenders 1,941,813 | attackers 1,695,098
+  DAY 00 // 00:01:00 | Trench Line Alpha (breach 6.3%) | defenders 575,564 | attackers 1,128,697
+  DAY 00 // 00:01:19 | Trench Line Alpha (breach 15.0%) | defenders 547,824 | attackers 642,975
+  DAY 00 // 00:01:39 | Trench Line Alpha (breach 24.0%) | defenders 511,767 | attackers 227,207
+  DAY 00 // 00:01:59 | Trench Line Alpha (breach 35.8%) | defenders 450,821 | attackers 8,622
+  DAY 00 // 00:02:19 | Trench Line Alpha (breach 41.3%) | defenders 414,256 | attackers 114
+  DAY 00 // 00:02:21 | Trench Line Alpha (breach 41.4%) | defenders 414,017 | attackers 0
+
+[EVENT LOG]
+  [COGITATOR RESET] BATTLE SIMULATION REINITIALIZED.
+  [TELEMETRY] PLANETARY MONTE CARLO PROJECTION UPDATED (20 RUNS).
+  [SCENARIO LOADED] 2. MACRAGGE POLAR FORTRESS (4M IMPERIUM VS 250M TYRANIDS)
+  [TELEMETRY] PLANETARY MONTE CARLO PROJECTION UPDATED (25 RUNS).
+  [CRITICAL BREACH] Orbital Defense Grid HAS FALLEN!
+  [RETREAT] DEFENDERS RE-FORMING AT Ash Wastes Perimeter
+  [CRITICAL BREACH] Ash Wastes Perimeter HAS FALLEN!
+  [RETREAT] DEFENDERS RE-FORMING AT Trench Line Alpha
+  [VICTORY] ATTACKING HOST BROKEN! DEFENDERS HOLD THE WORLD!
+  [TELEMETRY] BATTLE ARCHIVED TO bin/battle_telemetry.json
