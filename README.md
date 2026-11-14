@@ -31,6 +31,16 @@
 
 ---
 
+## Sample Battle Log
+
+A real capture from a headless run of the simulation engine — Scenario 2, **Macragge Polar Fortress** (4M Imperial defenders vs 250M Tyranids, no doctrines triggered). The Orbital Defense Grid and Ash Wastes Perimeter fall before the defenders hold at Trench Line Alpha with 414,017 survivors:
+
+![Sample battle log](docs/assets/battle-log.png)
+
+Full plain-text capture: [`docs/assets/battle-log.txt`](docs/assets/battle-log.txt)
+
+---
+
 ## 1. Tactical Overview
 
 **Omnisbelli** is a high-performance macro-scale planetary combat simulator written in **Modern C++17/C++20** with **zero external library dependencies**.
